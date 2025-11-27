@@ -15,7 +15,7 @@ I’m a Machine Learning & Data Science enthusiast passionate about AI, deep lea
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Jagdish-2004&theme=dark&no-frame=false&no-bg=false&margin-w=4)
 
-### ✍️ Random Dev Quote
+### ✍️ Random Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
